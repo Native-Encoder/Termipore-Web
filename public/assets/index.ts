@@ -74,3 +74,19 @@ export { default as architectsFirst } from './images/architects-page/architects-
 export { default as architectsSecond } from './images/architects-page/architects-second.webp';
 export { default as architectsThird } from './images/architects-page/architects-third.webp';
 export { default as architectsFourth } from './images/architects-page/architects-fourth.webp';
+
+// Installer logos
+export { default as installerAOne } from './images/installers/a-one-pest-solution.webp';
+export { default as installerAbans } from './images/installers/abans-pest-control.webp';
+export { default as installerBethel } from './images/installers/bethel-pest-control.webp';
+export { default as installerCpc } from './images/installers/ceylon-pest-control.webp';
+export { default as installerCne }from './images/installers/cne-pest-control.webp';
+export { default as installerEco } from './images/installers/eco-service-pvt-ltd.webp';
+export { default as installerExpert } from './images/installers/expert-pest-solution.webp';
+export { default as installerGlory } from './images/installers/glory-pest-solution.webp';
+export { default as installerGreen } from './images/installers/green-pest-management.webp';
+export { default as installerHayleys } from './images/installers/hayleys-pest-management.webp';
+export { default as installerManulas } from './images/installers/manulas-pest-control-and-fumigation.webp';
+export { default as installerPestFree } from './images/installers/pest-free-living.webp';
+export { default as installerPower } from './images/installers/power-pest-control.webp';
+export { default as installerUnited } from './images/installers/united-pest-management.webp';
